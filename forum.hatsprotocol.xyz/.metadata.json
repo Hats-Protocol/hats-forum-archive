@@ -1,0 +1,321 @@
+{
+  "archived_topic_ids": {
+    "12": {
+      "rendered_at": "2025-11-11T11:27:10.189415"
+    },
+    "76": {
+      "rendered_at": "2025-11-11T11:27:10.191299"
+    },
+    "82": {
+      "rendered_at": "2025-11-11T11:27:10.193057"
+    },
+    "28": {
+      "rendered_at": "2025-11-11T11:27:10.194539"
+    },
+    "67": {
+      "rendered_at": "2025-11-11T11:27:10.195980"
+    },
+    "71": {
+      "rendered_at": "2025-11-11T11:27:10.197549"
+    },
+    "68": {
+      "rendered_at": "2025-11-11T11:27:10.199112"
+    },
+    "83": {
+      "rendered_at": "2025-11-11T11:27:10.200470"
+    },
+    "19": {
+      "rendered_at": "2025-11-11T11:27:10.201628"
+    },
+    "5": {
+      "rendered_at": "2025-11-11T11:27:10.202418"
+    },
+    "3": {
+      "rendered_at": "2025-11-11T11:27:10.203227"
+    },
+    "18": {
+      "rendered_at": "2025-11-11T11:27:10.203928"
+    },
+    "63": {
+      "rendered_at": "2025-11-11T11:27:10.204635"
+    },
+    "15": {
+      "rendered_at": "2025-11-11T11:27:10.205697"
+    },
+    "37": {
+      "rendered_at": "2025-11-11T11:27:10.207609"
+    },
+    "87": {
+      "rendered_at": "2025-11-11T11:27:10.208912"
+    },
+    "84": {
+      "rendered_at": "2025-11-11T11:27:10.210158"
+    },
+    "23": {
+      "rendered_at": "2025-11-11T11:27:10.211280"
+    },
+    "31": {
+      "rendered_at": "2025-11-11T11:27:10.212213"
+    },
+    "75": {
+      "rendered_at": "2025-11-11T11:27:10.213718"
+    },
+    "86": {
+      "rendered_at": "2025-11-11T11:27:10.215051"
+    },
+    "57": {
+      "rendered_at": "2025-11-11T11:27:10.216238"
+    },
+    "14": {
+      "rendered_at": "2025-11-11T11:27:10.217514"
+    },
+    "16": {
+      "rendered_at": "2025-11-11T11:27:10.218442"
+    },
+    "73": {
+      "rendered_at": "2025-11-11T11:27:10.219324"
+    },
+    "70": {
+      "rendered_at": "2025-11-11T11:27:10.220557"
+    },
+    "17": {
+      "rendered_at": "2025-11-11T11:27:10.221480"
+    },
+    "61": {
+      "rendered_at": "2025-11-11T11:27:10.222770"
+    },
+    "85": {
+      "rendered_at": "2025-11-11T11:27:10.223990"
+    },
+    "4": {
+      "rendered_at": "2025-11-11T11:27:10.225228"
+    },
+    "88": {
+      "rendered_at": "2025-11-11T11:27:10.263315"
+    },
+    "74": {
+      "rendered_at": "2025-11-11T11:27:10.499053"
+    },
+    "78": {
+      "rendered_at": "2025-11-11T11:27:10.500777"
+    },
+    "92": {
+      "rendered_at": "2025-11-11T11:27:10.674133"
+    },
+    "91": {
+      "rendered_at": "2025-11-11T11:27:10.789748"
+    }
+  },
+  "topics": {
+    "12": {
+      "id": 12,
+      "title": "Forum Terms of Use & Privacy Policy",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-26-forum-terms-of-use-privacy-policy-id12.md",
+      "category": "General"
+    },
+    "76": {
+      "id": 76,
+      "title": "Minting Module Curation hats to Season 2 stewards",
+      "relative_path": "rendered-topics/2024-02-February/2024-02-22-minting-module-curation-hats-to-season-2-stewards-id76.md",
+      "category": "Uncategorized"
+    },
+    "82": {
+      "id": 82,
+      "title": "Hats protoDAO - protoREP allocations, Season 2",
+      "relative_path": "rendered-topics/2024-05-May/2024-05-29-hats-protodao-protorep-allocations-season-2-id82.md",
+      "category": "Uncategorized"
+    },
+    "28": {
+      "id": 28,
+      "title": "Wearer actions as a role responsibility entity",
+      "relative_path": "rendered-topics/2023-08-August/2023-08-25-wearer-actions-as-a-role-responsibility-entity-id28.md",
+      "category": "Protocol & Infrastructure"
+    },
+    "67": {
+      "id": 67,
+      "title": "Proposal: Modules Registry Curation, v0.1",
+      "relative_path": "rendered-topics/2023-11-November/2023-11-29-proposal-modules-registry-curation-v0-1-id67.md",
+      "category": "Uncategorized"
+    },
+    "71": {
+      "id": 71,
+      "title": "Steward protoVOTE allocations for Season 2",
+      "relative_path": "rendered-topics/2024-01-January/2024-01-24-steward-protovote-allocations-for-season-2-id71.md",
+      "category": "Uncategorized"
+    },
+    "68": {
+      "id": 68,
+      "title": "Proposal: Mint Module Curation hats to initial wearers",
+      "relative_path": "rendered-topics/2023-12-December/2023-12-07-proposal-mint-module-curation-hats-to-initial-wearers-id68.md",
+      "category": "Uncategorized"
+    },
+    "83": {
+      "id": 83,
+      "title": "Hats protoDAO \u2014 Steward protoVOTE allocations, Season 3",
+      "relative_path": "rendered-topics/2024-05-May/2024-05-30-hats-protodao-steward-protovote-allocations-season-3-id83.md",
+      "category": "Uncategorized"
+    },
+    "19": {
+      "id": 19,
+      "title": "3 forms of contributor compensation",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-27-3-forms-of-contributor-compensation-id19.md",
+      "category": "Contributions"
+    },
+    "5": {
+      "id": 5,
+      "title": "Welcome to Hats Protocol Community Forum! :wave:",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-26-welcome-to-hats-protocol-community-forum-id5.md",
+      "category": "General"
+    },
+    "3": {
+      "id": 3,
+      "title": "About the General category",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-26-about-the-general-category-id3.md",
+      "category": "General"
+    },
+    "18": {
+      "id": 18,
+      "title": "Why is it important to focus on hats, not heads (or roles, not souls)?",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-27-why-is-it-important-to-focus-on-hats-not-heads-or-roles-not-souls-id18.md",
+      "category": "Community Ideas, Requests & Discussion"
+    },
+    "63": {
+      "id": 63,
+      "title": "Discussion: Modules Registry Curation Mechanism",
+      "relative_path": "rendered-topics/2023-11-November/2023-11-09-discussion-modules-registry-curation-mechanism-id63.md",
+      "category": "Uncategorized"
+    },
+    "15": {
+      "id": 15,
+      "title": "About the Apps, Integrations, Templates & Tools category",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-26-about-the-apps-integrations-templates-tools-category-id15.md",
+      "category": "Apps, Integrations, Templates & Tools"
+    },
+    "37": {
+      "id": 37,
+      "title": "Hats Protocol Ethos",
+      "relative_path": "rendered-topics/2023-09-September/2023-09-19-hats-protocol-ethos-id37.md",
+      "category": "Community Ideas, Requests & Discussion"
+    },
+    "87": {
+      "id": 87,
+      "title": "Hats protoDAO \u2014 Steward protoVOTE allocations, Season 4",
+      "relative_path": "rendered-topics/2024-09-September/2024-09-13-hats-protodao-steward-protovote-allocations-season-4-id87.md",
+      "category": "Uncategorized"
+    },
+    "84": {
+      "id": 84,
+      "title": "Approve the Staking Shaman for Role Curator hat eligibility",
+      "relative_path": "rendered-topics/2024-05-May/2024-05-30-approve-the-staking-shaman-for-role-curator-hat-eligibility-id84.md",
+      "category": "Uncategorized"
+    },
+    "23": {
+      "id": 23,
+      "title": "Hats Protocol Documentation Feedback",
+      "relative_path": "rendered-topics/2023-07-July/2023-07-14-hats-protocol-documentation-feedback-id23.md",
+      "category": "Community Ideas, Requests & Discussion"
+    },
+    "31": {
+      "id": 31,
+      "title": "Personalizing Our Hats: A Sewing Proposal \ud83e\udea1",
+      "relative_path": "rendered-topics/2023-09-September/2023-09-07-personalizing-our-hats-a-sewing-proposal-id31.md",
+      "category": "Community Ideas, Requests & Discussion"
+    },
+    "75": {
+      "id": 75,
+      "title": "Module Curation Next Steps (Season 2+)",
+      "relative_path": "rendered-topics/2024-02-February/2024-02-21-module-curation-next-steps-season-2-id75.md",
+      "category": "protoDAO"
+    },
+    "86": {
+      "id": 86,
+      "title": "Hats protoDAO - protoREP allocations, Season 3",
+      "relative_path": "rendered-topics/2024-09-September/2024-09-13-hats-protodao-protorep-allocations-season-3-id86.md",
+      "category": "Uncategorized"
+    },
+    "57": {
+      "id": 57,
+      "title": "Tradeoffs in HatsWallet security",
+      "relative_path": "rendered-topics/2023-10-October/2023-10-30-tradeoffs-in-hatswallet-security-id57.md",
+      "category": "Uncategorized"
+    },
+    "14": {
+      "id": 14,
+      "title": "About the Community Ideas, Requests & Discussion category",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-26-about-the-community-ideas-requests-discussion-category-id14.md",
+      "category": "Community Ideas, Requests & Discussion"
+    },
+    "16": {
+      "id": 16,
+      "title": "About the Protocol & Infrastructure category",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-26-about-the-protocol-infrastructure-category-id16.md",
+      "category": "Protocol & Infrastructure"
+    },
+    "73": {
+      "id": 73,
+      "title": "Steward onboarding migrating protoREP to a new address",
+      "relative_path": "rendered-topics/2024-01-January/2024-01-25-steward-onboarding-migrating-protorep-to-a-new-address-id73.md",
+      "category": "Uncategorized"
+    },
+    "70": {
+      "id": 70,
+      "title": "Hats protoDAO - protoREP allocations, Season 1",
+      "relative_path": "rendered-topics/2024-01-January/2024-01-18-hats-protodao-protorep-allocations-season-1-id70.md",
+      "category": "Uncategorized"
+    },
+    "17": {
+      "id": 17,
+      "title": "About the Contributions category",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-26-about-the-contributions-category-id17.md",
+      "category": "Contributions"
+    },
+    "61": {
+      "id": 61,
+      "title": "About the protoDAO category",
+      "relative_path": "rendered-topics/2023-11-November/2023-11-09-about-the-protodao-category-id61.md",
+      "category": "protoDAO"
+    },
+    "85": {
+      "id": 85,
+      "title": "Season 3 Module Curation Hats Minting and Revocation",
+      "relative_path": "rendered-topics/2024-06-June/2024-06-25-season-3-module-curation-hats-minting-and-revocation-id85.md",
+      "category": "Uncategorized"
+    },
+    "4": {
+      "id": 4,
+      "title": "FAQ/Guidelines",
+      "relative_path": "rendered-topics/2023-06-June/2023-06-26-faq-guidelines-id4.md",
+      "category": "General"
+    },
+    "88": {
+      "id": 88,
+      "title": "Haberdasher Labs retro funding OP distributions for Role Curators in Season 3",
+      "relative_path": "rendered-topics/2024-09-September/2024-09-16-haberdasher-labs-retro-funding-op-distributions-for-role-curators-in-season-3-id88.md",
+      "category": "Contributions"
+    },
+    "74": {
+      "id": 74,
+      "title": "Enabling Modules to be redeployed in case of incorrect configuration by HatsModulesFactory",
+      "relative_path": "rendered-topics/2024-01-January/2024-01-30-enabling-modules-to-be-redeployed-in-case-of-incorrect-configuration-by-hatsmodulesfactory-id74.md",
+      "category": "Protocol & Infrastructure"
+    },
+    "78": {
+      "id": 78,
+      "title": "Registry versioning for backward compatibility",
+      "relative_path": "rendered-topics/2024-03-March/2024-03-08-registry-versioning-for-backward-compatibility-id78.md",
+      "category": "Protocol & Infrastructure"
+    },
+    "92": {
+      "id": 92,
+      "title": "Haberdasher Labs retro funding OP distributions for Role Curators in Season 4",
+      "relative_path": "rendered-topics/2024-12-December/2024-12-27-haberdasher-labs-retro-funding-op-distributions-for-role-curators-in-season-4-id92.md",
+      "category": "Contributions"
+    },
+    "91": {
+      "id": 91,
+      "title": "Hats protoDAO \u2014 protoREP allocations, Season 4",
+      "relative_path": "rendered-topics/2024-12-December/2024-12-27-hats-protodao-protorep-allocations-season-4-id91.md",
+      "category": "protoDAO"
+    }
+  }
+}
